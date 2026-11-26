@@ -2,10 +2,8 @@
 
 برنامج مجاني مغلق المصدر لـWindows x64. هذا المستودع للتنزيلات والوثائق العامة فقط.
 
-- [الإصدار التجريبي 0.4.33](https://github.com/Y1aman/silk-downloads/releases/tag/v0.4.33)
-- [دليل Windows](https://github.com/Y1aman/silk-downloads/releases/download/v0.4.33/README-Windows.md)
-- [ملاحظات الإصدار](https://github.com/Y1aman/silk-downloads/releases/download/v0.4.33/RELEASE-NOTES.md)
-- [بصمات التنزيل](https://github.com/Y1aman/silk-downloads/releases/download/v0.4.33/SHA256SUMS.txt)
+- [تنزيل أحدث إصدار لـWindows x64](https://github.com/Y1aman/silk-downloads/releases/latest)
+  تتضمن صفحة الإصدار المثبّت والنسخة المحمولة، إلى جانب دليل Windows وملاحظات الإصدار وبصمات SHA-256.
 - [البلاغات العامة](https://github.com/Y1aman/silk-downloads/issues)
 
 واجهة محادثة محلية تجمع Codex وCopilot، مع اختيار مشارك أو عدة مشاركين، ومناقشة اختيارية بجولتين، وإرفاق الصور. تتوفر العربية والإنجليزية، والمظهر الفاتح والداكن وحسب الجهاز، مع حفظ الاختيار على جهازك. تبقى الرسائل وأسماء المشاريع بلغتها الأصلية.
